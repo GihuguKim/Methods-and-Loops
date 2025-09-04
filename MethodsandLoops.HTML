@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Methods and Loops Example</title>
+</head>
+
+<body>
+    <h1>JavaScript Methods and Loops</h1>
+    <button onclick="showSum()">Show Sum</button>
+    <button onclick="showNumbers()">Show Numbers (For Loop)</button>
+    <button onclick="showNumbersWhile()">Show Numbers (While Loop)</button>
+    <button onclick="showTable()">Show Multiplication Table</button>
+
+    <h2>Output:</h2>
+    <pre id="output"></pre>
+
+    <script>
+        // Method to add numbers
+        function addNumbers(a, b) {
+            return a + b;
+        }
+
+        function showSum() {
+            let result = addNumbers(5, 7);
+            document.getElementById("output").textContent = "The sum is: " + result;
+        }
+
+        // For loop
+        function showNumbers() {
+            let text = "";
+            for (let i = 1; i <= 5; i++) {
+                text += "Number: " + i + "\n";
+            }
+            document.getElementById("output").textContent = text;
+        }
+
+        // While loop
+        function showNumbersWhile() {
+            let text = "";
+            let x = 1;
+            while (x <= 5) {
+                text += "While loop number: " + x + "\n";
+                x++;
+            }
+            document.getElementById("output").textContent = text;
+        }
+
+        // Method + Loop: Multiplication Table
+        function multiplicationTable(number) {
+            let text = "";
+            for (let i = 1; i <= 10; i++) {
+                text += number + " x " + i + " = " + (number * i) + "\n";
+            }
+            return text;
+        }
+
+        function showTable() {
+            let table = multiplicationTable(5);
+            document.getElementById("output").textContent = table;
+        }
+    </script>
+</body>
+
+</html>
